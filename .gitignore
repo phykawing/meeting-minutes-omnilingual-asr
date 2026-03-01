@@ -1,0 +1,16 @@
+# Meeting data (user-specific)
+Agenda.txt
+minutes.mp3
+minutes.wav
+
+# Generated output
+output/
+
+# Model cache (multi-GB, downloaded at runtime)
+.cache/
+
+# Python virtual environment
+.venv/
+
+# Claude Code local settings
+.claude/

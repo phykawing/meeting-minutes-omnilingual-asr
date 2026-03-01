@@ -1,0 +1,24 @@
+[project]
+name = "cantonese-meeting-transcriber"
+version = "0.1.0"
+description = "Transcribe Cantonese meeting recordings using OmniLingual-ASR and format as HK-style minutes"
+requires-python = ">=3.10,<3.13"
+
+dependencies = [
+    "torch==2.8.0",
+    "torchaudio==2.8.0",
+    "omnilingual-asr",
+    "soundfile",
+    "numpy",
+]
+
+[project.optional-dependencies]
+format = [
+    "anthropic",
+]
+
+[tool.uv]
+extra-index-url = [
+    "https://download.pytorch.org/whl/cu128",
+    "https://fair.pkg.atmeta.com/fairseq2/whl/pt2.8.0/cu128",
+]

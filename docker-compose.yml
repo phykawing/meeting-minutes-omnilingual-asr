@@ -1,0 +1,16 @@
+services:
+  transcribe:
+    build: .
+    volumes:
+      - .:/app/data
+      - ./.cache:/app/.cache
+    working_dir: /app
+    environment:
+      - XDG_CACHE_HOME=/app/.cache
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
